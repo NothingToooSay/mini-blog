@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #2a003f, #0b0014);
+  color: #eae6f7;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 30px;
+}
+
+.title {
+  text-align: center;
+  color: #ff7ad9;
+  text-shadow: 0 0 8px rgba(255, 122, 217, 0.6);
+}
+
+.card {
+  background: rgba(30, 10, 50, 0.9);
+  border-radius: 16px;
+  padding: 20px;
+  margin-top: 25px;
+  box-shadow: 0 0 20px rgba(170, 80, 255, 0.15);
+}
+
+input, textarea {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #120018;
+  color: #fff;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  margin-top: 12px;
+  padding: 10px 18px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(135deg, #ff4fd8, #7f4dff);
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(255, 100, 220, 0.6);
+}
+
+.article h2 {
+  color: #d9b3ff;
+}
+
+.author {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.comments {
+  margin-top: 20px;
+}
+
+.comment {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 8px;
+}
+
+.comment strong {
+  color: #ff9ce6;
+}
+
+.comment-form {
+  margin-top: 15px;
+}
